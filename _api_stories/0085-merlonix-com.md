@@ -1,7 +1,7 @@
 ---
-title: How to Convert a REST API into an MCP Server (OpenAPI → MCP)
-link: https://merlonix.com/blog/convert-rest-api-to-mcp-server/
-published: '2026-07-08'
+title: 'MCP SSE vs Streamable HTTP: Differences + How to Detect'
+link: https://merlonix.com/blog/streamable-http-vs-sse-mcp-transports/
+published: '2026-08-03'
 provider: merlonix-com
 repo: https://github.com/api-evangelist/merlonix-com
 domain: merlonix.com
